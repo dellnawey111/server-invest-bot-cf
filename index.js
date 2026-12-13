@@ -50,7 +50,7 @@ export default {
           `<tg-emoji emoji-id="${E.shield}">🛡</tg-emoji> <b>Welcome to Server Invest</b>\n\n` +
           `<tg-emoji emoji-id="${E.eye}">👁‍🗨</tg-emoji> <b>Платформа аренды вычислительных мощностей с ежедневным доходом.</b>`;
 
-        const photoUrl = "https://i.ibb.co/ТВОЯ_ССЫЛКА/logo.jpg"; // ЗАМЕНИ
+        const photoUrl = "https://server-invest.ru/logo.jpg"; // ЗАМЕНИ
         const kb = new InlineKeyboard()
           .webApp("Open the App", "https://server-invest.ru").icon(E.like).primary()
           .row()
